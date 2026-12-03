@@ -4,6 +4,8 @@ Every anime with an **official Hindi, Tamil or Telugu dub** in India, the platfo
 
 Maintained by **[AniLumi](https://anilumi.in/hindi-dub)**, which tracks official Indian anime dubs and re-checks them every week. Browse the same data with posters, prices and how to switch the audio at **[anilumi.in/hindi-dub](https://anilumi.in/hindi-dub)** (Tamil: [anilumi.in/tamil-dub](https://anilumi.in/tamil-dub), Telugu: [anilumi.in/telugu-dub](https://anilumi.in/telugu-dub)).
 
+Also on [Kaggle](https://www.kaggle.com/datasets/harshlariya98/official-indian-anime-dubs-hindi-tamil-telugu) and [Hugging Face](https://huggingface.co/datasets/harshlariya/official-indian-anime-dubs). This GitHub copy is the one rebuilt every week.
+
 ## Files
 
 | File | What's in it |
