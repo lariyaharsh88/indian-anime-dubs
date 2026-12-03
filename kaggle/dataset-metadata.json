@@ -1,0 +1,8 @@
+{
+  "title": "Official Indian Anime Dubs (Hindi, Tamil, Telugu)",
+  "subtitle": "Which anime have an official Hindi, Tamil or Telugu dub in India, where, and the source",
+  "id": "OWNER/official-indian-anime-dubs",
+  "licenses": [{ "name": "CC-BY-4.0" }],
+  "keywords": ["anime", "india", "hindi", "streaming", "entertainment"],
+  "description": "Every anime with an official Hindi, Tamil or Telugu dub in India, the platform that carries it (Crunchyroll, Netflix, Prime Video, JioHotstar, Muse India and others) and the source that confirms it, plus popular shows checked and found without a Hindi dub. One row per anime and language. Re-checked weekly by AniLumi (https://anilumi.in/hindi-dub); updated copy on GitHub: https://github.com/lariyaharsh88/indian-anime-dubs. Licence CC BY 4.0: credit \"AniLumi (anilumi.in)\" with a link to https://anilumi.in/hindi-dub."
+}

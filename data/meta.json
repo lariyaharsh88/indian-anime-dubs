@@ -1,0 +1,18 @@
+{
+ "source": "AniLumi (https://anilumi.in/hindi-dub)",
+ "licence": "CC BY 4.0",
+ "hindi_checked": "2026-11-11",
+ "hindi_last_scan": "2026-11-28",
+ "regional_checked": "2026-11-15",
+ "rows": 501,
+ "hindi": {
+  "official_dub": 131,
+  "none_found": 164
+ },
+ "tamil": {
+  "official_dub": 103
+ },
+ "telugu": {
+  "official_dub": 103
+ }
+}
